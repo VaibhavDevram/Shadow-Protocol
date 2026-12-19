@@ -59,6 +59,17 @@ Game::Game()
     }
 
     initAudio();
+
+    // Load window icon & Main Menu logo
+    sf::Image iconImg;
+    if (iconImg.loadFromFile("assets/ui/icon_64.png") || iconImg.loadFromFile("../assets/ui/icon_64.png")) {
+        m_window.setIcon(iconImg);
+    }
+    if (m_logoTexture.loadFromFile("assets/ui/logo.png") || m_logoTexture.loadFromFile("../assets/ui/logo.png")) {
+        m_logoTexture.setSmooth(true);
+        m_hasLogo = true;
+    }
+
     m_weaponDefs = getDefaultWeapons();
     m_saveData = SaveSystem::load();
     m_leaderboard.init();
@@ -983,14 +994,24 @@ void Game::renderMainMenu() {
         m_window.draw(h);
     }
 
-    sf::Text title(m_font, "SHADOW PROTOCOL: LAST SIGNAL", 46);
+    if (m_hasLogo) {
+        sf::Sprite logo(m_logoTexture);
+        const auto lsz = m_logoTexture.getSize();
+        const float targetSize = 112.0f;
+        const float s = targetSize / static_cast<float>(lsz.x);
+        logo.setScale({s, s});
+        logo.setPosition({sz.x * 0.5f - targetSize * 0.5f, 36.0f});
+        m_window.draw(logo);
+    }
+
+    sf::Text title(m_font, "SHADOW PROTOCOL: LAST SIGNAL", 42);
     title.setFillColor(sf::Color(0, 225, 255));
-    title.setPosition({sz.x * 0.5f - 360.0f, 150.0f});
+    title.setPosition({sz.x * 0.5f - 335.0f, 162.0f});
     m_window.draw(title);
 
-    sf::Text tag(m_font, "One city. Twelve operatives. Only one survives.", 20);
+    sf::Text tag(m_font, "One city. Twelve operatives. Only one survives.", 19);
     tag.setFillColor(sf::Color(215, 225, 240));
-    tag.setPosition({sz.x * 0.5f - 250.0f, 220.0f});
+    tag.setPosition({sz.x * 0.5f - 238.0f, 220.0f});
     m_window.draw(tag);
 
     sf::Text opts(m_font,

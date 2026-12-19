@@ -28,10 +28,15 @@ if(nlohmann_json_FOUND)
     target_compile_definitions(shadow_core PUBLIC HAS_NLOHMANN_JSON=1)
 endif()
 
-add_executable(ShadowProtocol
+set(APP_SOURCES
     src/main.cpp
     src/game/Game.cpp
 )
+if(WIN32)
+    list(APPEND APP_SOURCES assets/app.rc)
+endif()
+
+add_executable(ShadowProtocol ${APP_SOURCES})
 target_link_libraries(ShadowProtocol PRIVATE
     shadow_core
     SFML::Graphics
@@ -40,10 +45,12 @@ target_link_libraries(ShadowProtocol PRIVATE
     SFML::Audio
 )
 
-# Copy config folder next to executable on build
+# Copy config and assets folders next to executable on build
 add_custom_command(TARGET ShadowProtocol POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
     ${CMAKE_SOURCE_DIR}/config $<TARGET_FILE_DIR:ShadowProtocol>/config
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+    ${CMAKE_SOURCE_DIR}/assets $<TARGET_FILE_DIR:ShadowProtocol>/assets
 )
 
 # Automated unit tests (no window/audio required)

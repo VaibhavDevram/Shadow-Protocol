@@ -52,6 +52,8 @@ private:
     sf::View m_uiView;
     sf::Font m_font;
     bool m_hasFont = false;
+    sf::Texture m_logoTexture;
+    bool m_hasLogo = false;
 
     // Synthesized procedural SFX (no external wav files required)
     sf::SoundBuffer m_shotBuffer;

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ui/logo.png" alt="Shadow Protocol: Last Signal Logo" width="180" />
+</p>
+
 # SHADOW PROTOCOL: LAST SIGNAL
 
 *"One city. Twelve operatives. Only one survives."*
