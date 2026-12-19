@@ -1,0 +1,67 @@
+[
+  {
+    "id": "pistol",
+    "name": "P-9 Pulse Pistol",
+    "damage": 18.0,
+    "magSize": 12,
+    "reloadTime": 1.1,
+    "fireRate": 4.2,
+    "range": 520.0,
+    "spreadDeg": 2.5,
+    "bulletSpeed": 950.0,
+    "pellets": 1,
+    "soundRadius": 380.0
+  },
+  {
+    "id": "ar",
+    "name": "Viper AR-47",
+    "damage": 24.0,
+    "magSize": 28,
+    "reloadTime": 1.8,
+    "fireRate": 8.5,
+    "range": 700.0,
+    "spreadDeg": 3.5,
+    "bulletSpeed": 1150.0,
+    "pellets": 1,
+    "soundRadius": 560.0
+  },
+  {
+    "id": "smg",
+    "name": "Neon-X SMG",
+    "damage": 13.0,
+    "magSize": 32,
+    "reloadTime": 1.4,
+    "fireRate": 13.5,
+    "range": 420.0,
+    "spreadDeg": 6.0,
+    "bulletSpeed": 980.0,
+    "pellets": 1,
+    "soundRadius": 440.0
+  },
+  {
+    "id": "shotgun",
+    "name": "Breacher SG-8",
+    "damage": 14.0,
+    "magSize": 6,
+    "reloadTime": 2.1,
+    "fireRate": 1.4,
+    "range": 260.0,
+    "spreadDeg": 15.0,
+    "bulletSpeed": 880.0,
+    "pellets": 6,
+    "soundRadius": 650.0
+  },
+  {
+    "id": "sniper",
+    "name": "Spectre SR-9",
+    "damage": 78.0,
+    "magSize": 5,
+    "reloadTime": 2.5,
+    "fireRate": 0.75,
+    "range": 1050.0,
+    "spreadDeg": 0.6,
+    "bulletSpeed": 1550.0,
+    "pellets": 1,
+    "soundRadius": 780.0
+  }
+]

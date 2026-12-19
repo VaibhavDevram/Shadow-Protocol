@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+.vscode/
+.idea/
+*.exe
+*.dll
+*.o
+*.obj
+*.db
+save_data.json
+.DS_Store
