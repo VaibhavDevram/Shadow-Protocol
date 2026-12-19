@@ -32,9 +32,6 @@ set(APP_SOURCES
     src/main.cpp
     src/game/Game.cpp
 )
-if(WIN32)
-    list(APPEND APP_SOURCES assets/app.rc)
-endif()
 
 add_executable(ShadowProtocol ${APP_SOURCES})
 target_link_libraries(ShadowProtocol PRIVATE
