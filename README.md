@@ -6,6 +6,8 @@
 
 *"One city. Twelve operatives. Only one survives."*
 
+**Play Now (Windows Download):** [Download v1.0.0 (`ShadowProtocol-Windows.zip`)](https://github.com/VaibhavDevram/Shadow-Protocol/releases/tag/v1.0.0) — extract and double-click `ShadowProtocol.exe`!
+
 A single-player, top-down cyberpunk tactical survival shooter built in **C++20**, **SFML 3**, and **CMake** — featuring **A\* pathfinding**, **Finite State Machines (FSM)**, **raycasted stealth vision cones**, **5 weapons**, **randomised looting**, a **5-phase shrinking Blackout Zone**, and **Endless Survival** wave mode.
 
 ## Features
