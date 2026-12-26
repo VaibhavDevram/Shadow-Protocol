@@ -4,6 +4,10 @@
 
 # SHADOW PROTOCOL: LAST SIGNAL
 
+
+
+![Shadow Protocol Gameplay](https://raw.githubusercontent.com/VaibhavDevram/VaibhavDevram.github.io/main/assets/shadow-protocol.png)
+
 *"One city. Twelve operatives. Only one survives."*
 
 **Play Now (Windows Download):** [Download v1.0.0 (`ShadowProtocol-Windows.zip`)](https://github.com/VaibhavDevram/Shadow-Protocol/releases/tag/v1.0.0) — extract and double-click `ShadowProtocol.exe`!
